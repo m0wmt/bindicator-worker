@@ -12,7 +12,9 @@ The worker is protected by a USER_TOKEN secret to stop anyone just accessing the
 
 Used this [guide](https://developers.cloudflare.com/workers/get-started/guide/) to get me started.  Was inspired to have a look by a reddit post on the ESP32 sub-reddit, their project code is available [here](https://github.com/Pixvi/esp32-alarm-gateway).
 
-Did use 'curl' for testing but the USER_TOKEN header wasn't being passed to the worker for some reason, installed 'Postman' and it worked first time!
+Used 'curl' for testing and it all worked but when deployed the USER_TOKEN header wasn't being passed to the worker for some reason, all that had changed was moving from local IP to Cloudflare. I installed 'Postman' and it worked first time. Have also tested it via an ESP32 calling the end point, worked first time.
+
+## Getting Started
 
 Create the project
    ```bash
@@ -23,6 +25,8 @@ Deploy the project locally, the USER_TOKEN secret is stored locally in .dev.vars
    ```bash
    npx wrangler dev
    ```
+
+## Deploying To Production
 
 Create the USER_TOKEN secret on Cloudflare
    ```bash
