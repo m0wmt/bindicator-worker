@@ -1,0 +1,5 @@
+# Copy to ".dev.vars" for local dev (wrangler dev). Do not commit.
+# Production: set via "wrangler secret put DEVICE_TOKEN" etc.
+# Use long random tokens (e.g. openssl rand -hex 32).
+# DEVICE_TOKEN=replace-with-a-long-random-token
+# USER_TOKEN=replace-with-a-long-random-token
