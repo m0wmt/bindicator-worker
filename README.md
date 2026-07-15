@@ -28,6 +28,11 @@ Deploy the project locally, the USER_TOKEN secret is stored locally in .dev.vars
 
 ## Deploying To Production
 
+Login to Cloudflare
+   ```bash
+   npx wrangler login
+   ```
+
 Create the USER_TOKEN secret on Cloudflare
    ```bash
    npx wrangler secret put USER_TOKEN
