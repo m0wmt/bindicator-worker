@@ -21,6 +21,11 @@ Create the project
    npm create cloudflare@latest -- bindicator-worker
    ```
 
+Install Wrangler in your Worker project
+   ```bash
+   npm i -D wrangler@latest
+   ```
+
 Deploy the project locally, the USER_TOKEN secret is stored locally in .dev.vars 
    ```bash
    npx wrangler dev
@@ -46,4 +51,9 @@ Deploy the project to Cloudflare
 Monitor the worker live
    ```bash
    npx wrangler tail
+   ```
+
+Update Wrangler
+   ```bash
+   npm i -D wrangler@latest
    ```
