@@ -57,3 +57,6 @@ Update Wrangler
    ```bash
    npm i -D wrangler@latest
    ```
+
+## Notes to myself
+Updating this instance from the command line didn't work for me so I updated manually by logging in to my instance on cloudflare and deploying manually via; edit code -> deploy.
